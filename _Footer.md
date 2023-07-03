@@ -1,1 +1,2 @@
-![z](https://github.com/perseul/akaitem/assets/53841377/46986361-54dc-454e-b65d-a2ca88a57fd3)
+
+![zz](https://github.com/perseul/akaitem/assets/53841377/8cb939bc-daf4-4b1d-8bc5-51e4bd324d2e)
