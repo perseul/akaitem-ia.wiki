@@ -33,7 +33,7 @@ _aqui podemos realizar o checkout dos produtos, utilizando uma integração com 
 ![paypal](https://github.com/perseul/node-api/assets/53841377/90b87954-be9e-413b-bcc6-3fc297838447)
 
 
-# Donwload / install Node
+# Download / Install Node
 
 1. _**Ao clonar esse repo certifique-se que tenha o Node.js instalado em sua maquina para conseguir utilizar os comandos NPM faça o download através desse link: https://nodejs.org/pt-br/download**_ 
 
