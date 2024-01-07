@@ -39,3 +39,18 @@ npm run dev
 
 * se deu tudo certo você irá ver a mensagem (Conectamos ao MongoDB!) e já conseguir realizar as requisições na porta 3001 via Insomnia: link da wiki criando e configurando as requisições http via Insomnia rest: https://github.com/perseul/node-api/wiki/Insomnia-Rest , se quiser dar uma olhada no app front end com React que consome os dados dessa api, de uma olhada nesse link: https://github.com/perseul/akaitem
 
+# Testes de integração
+Com o server já iniciado e escutando a porta 3001 (mensagem "Conectamos ao mongoDB"), abra uma nova janela de terminal e digite o seguinte comando para executar o arquivo de testes com o mocha:
+```
+npx mocha ./tests/httpTest.js
+```
+![tests](https://github.com/perseul/node-api/assets/53841377/330e07e0-5487-4de9-9dc9-dd68d1e23330)
+
+# Swagger (OpenAPI)
+Foi adicionado a interface do Swagger para a documentação da API, com o server iniciado pode acessar essa UI no seguinte endpoint em seu navegador:
+```
+http://localhost:3001/doc
+```
+
+![s](https://github.com/perseul/node-api/assets/53841377/cee4d3b9-d198-429d-a283-91c314b9253c)
+
